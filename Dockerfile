@@ -5,7 +5,7 @@ WORKDIR /work
 # psx8.github.io now vendors its own 14.00-14.02 (Afterglow + GoldHEN) host
 # under www/1400, selector route included, so it is no longer cloned or
 # patched in separately here.
-RUN git clone --depth 1 https://github.com/psx8/psx8.github.io.git www
+RUN git clone --depth 1 https://github.com/GST-4649/psx8.github.io.git www
 
 COPY scripts/ /overlays/scripts/
 
